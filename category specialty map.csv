@@ -1,0 +1,25 @@
+category_draft,suggested_specialty,doctors_in_dataset,status
+Mental health and behaviour,Psychiatrist,71,ok
+Mental health and behaviour,Psychologist,4,ok
+Eye,Ophthalmologist,15,ok
+"Ear, nose and throat",ENT Specialist,123,ok
+Mouth and teeth,Dentist,72,ok
+Heart and circulation,Cardiologist,114,ok
+Lungs and breathing,Pulmonologist,8,ok
+Lungs and breathing,General Physician,78,ok
+Digestive system,Gastroenterologist and Hepatologist,18,ok
+Digestive system,General Physician,78,ok
+Urinary and kidney,Urologist,73,ok
+Urinary and kidney,Nephrologist,9,ok
+Women's health and pregnancy,Gynecologist,237,ok
+"Skin, hair and nails",Dermatologist,166,ok
+"Bones, joints and muscles",Orthopedic Specialist,2,ok
+"Bones, joints and muscles",Physiotherapist,18,ok
+Head and nervous system,Neurologist,0,no doctors with this specialty in the file
+Head and nervous system,Neurosurgeon,21,ok
+Head and nervous system,General Physician,78,ok
+Blood and immune system,Hematologist,8,ok
+Blood and immune system,General Physician,78,ok
+Child growth and development,Pediatrician,306,ok
+General body,General Physician,78,ok
+Other or unsorted,General Physician,78,ok

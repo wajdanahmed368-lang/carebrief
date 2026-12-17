@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CareBrief | Medical Health Care</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="top">
+  <header class="top">
+    <a class="brand" href="#top">
+      <svg class="brand-cross" viewBox="0 0 40 40" width="32" height="32" aria-hidden="true">
+        <path d="M15 4h10v11h11v10H25v11H15V25H4V15h11V4z" fill="#4b89bc"/>
+        <path d="M18 7h10v11h11v10H28v11H18V28H7V18h11V7z" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+      </svg>
+      <span class="brand-name" data-t="title">CareBrief</span>
+    </a>
+    <div class="controls">
+      <label class="lang">
+        <span data-t="language">Language</span>
+        <select id="lang">
+          <option value="auto" data-t="auto">Auto</option>
+          <option value="en">English</option>
+          <option value="ro">Roman Urdu</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <svg class="hero-wave" viewBox="0 0 1200 560" preserveAspectRatio="none">
+        <path d="M0,455 C190,415 320,445 470,350 C630,250 760,150 960,155 C1070,158 1140,185 1200,210 L1200,560 L0,560 Z" fill="#eef3f8"/>
+        <path d="M290,560 C440,460 560,360 760,340 C930,323 1080,375 1200,420 L1200,560 Z" fill="#e2ebf4"/>
+        <path d="M510,335 h72 v-72 h76 v72 h72 v76 h-72 v72 h-76 v-72 h-72 Z" fill="#d3e1ef" opacity="0.72"/>
+      </svg>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <h1 class="hero-display">
+          <span class="accent" data-t="heroTop">Medical</span>
+          <span data-t="heroBottom">Health Care</span>
+        </h1>
+        <p class="hero-lead" data-t="heroLead">Compassion and Quality in Every Care</p>
+        <p class="hero-desc" data-t="subtitle">Write how you feel to see possible causes, tests, care tips, and which doctor to visit.</p>
+        <div class="hero-actions">
+          <button id="beginBtn" class="begin-btn" type="button" data-t="beginBtn">BEGIN</button>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <svg id="heroSvg" viewBox="0 0 560 500" fill="none" xmlns="http://www.w3.org/2000/svg"></svg>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="feature-card" id="analyzer" hidden>
+      <div id="workspace" class="workspace">
+        <div class="strip" role="note" data-t="emergencyStrip"></div>
+        <div class="ask">
+          <div class="bubble"><span class="avatar" aria-hidden="true">+</span><p data-t="prompt">Tell me your symptoms in your own words.</p></div>
+          <textarea id="symptoms" rows="4" aria-label="Symptoms"></textarea>
+          <div class="row">
+            <button id="analyzeBtn" class="primary" type="button" data-t="analyze">Analyze</button>
+            <button id="clearBtn" class="ghost" type="button" data-t="clear">Clear</button>
+            <span class="hint">Ctrl + Enter</span>
+          </div>
+          <div class="examples">
+            <span data-t="examples">Try an example:</span>
+            <button class="chip ex" type="button">Fever, body pain and pain behind my eyes for 3 days</button>
+            <button class="chip ex" type="button">mujhe 2 din se dast aur ulti ho rahi hai, bahar ka khana khaya tha</button>
+            <button class="chip ex" type="button">burning when I pee and need to pee a lot</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="output" aria-live="polite"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-mission">
+        <p data-t="mission">Compassion and quality care, starting with clear information about your symptoms.</p>
+      </div>
+      <button id="backTopBtn" class="back-top" type="button" data-t="backTop">Back to top</button>
+    </div>
+  </footer>
+
+  <script src="data/app-data.js"></script>
+  <script src="js/knowledge.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

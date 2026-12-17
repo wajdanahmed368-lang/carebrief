@@ -1,0 +1,91 @@
+disease_id,disease,commonness_tier,category_draft,symptom_count,in_train,in_test
+D012,Acne,1,"Skin, hair and nails",7,1,1
+D018,Acute bronchitis,1,Lungs and breathing,6,1,1
+D041,Allergic conjunctivitis,1,Eye,6,1,1
+D042,Allergic reactions,1,"Skin, hair and nails",6,1,1
+D043,Allergic rhinitis,1,"Ear, nose and throat",5,1,1
+D055,Anemia,1,Blood and immune system,16,1,1
+D083,Asthma,1,Lungs and breathing,9,1,1
+D085,Atopic dermatitis,1,"Skin, hair and nails",7,1,1
+D095,Bacterial gastroenteritis,1,Digestive system,7,1,1
+D131,Canker sore,1,Mouth and teeth,4,1,1
+D176,Common cold,1,"Ear, nose and throat",15,1,1
+D186,Conjunctivitis or pink eye,1,Eye,12,1,1
+D187,Coronavirus,1,Lungs and breathing,20,1,1
+D195,Cystitis - acute,1,Urinary and kidney,10,1,1
+D198,Dehydration,1,Urinary and kidney,17,1,1
+D224,Ear infection,1,"Ear, nose and throat",12,1,1
+D268,Flu,1,Lungs and breathing,35,1,1
+D280,Gastritis,1,Digestive system,12,1,1
+D287,Gingivitis,1,Mouth and teeth,10,1,1
+D310,Hemorrhoids,1,Digestive system,10,1,1
+D326,Hives,1,"Skin, hair and nails",8,1,1
+D350,Insomnia,1,Urinary and kidney,7,1,1
+D360,Laryngitis,1,"Ear, nose and throat",11,1,1
+D004,Abnormal uterine bleeding (AUB),2,Women's health and pregnancy,8,1,1
+D053,Anaphylaxis,2,Digestive system,16,1,1
+D058,Anorexia,2,Mental health and behaviour,8,1,1
+D074,Appendicitis,2,Digestive system,6,1,1
+D076,Arrhythmias,2,Heart and circulation,9,1,1
+D078,Arthritis,2,"Bones, joints and muscles",5,1,1
+D086,Atrial fibrillation and atrial flutter,2,Heart and circulation,10,1,1
+D088,Attention deficit hyperactivity disorder,2,Mental health and behaviour,18,1,1
+D090,Autism spectrum disorder,2,Mental health and behaviour,35,1,1
+D105,Benign positional vertigo,2,Digestive system,6,1,1
+D109,Binge eating disorder,2,Mental health and behaviour,7,1,1
+D110,Bipolar disorder,2,Mental health and behaviour,9,1,1
+D121,Breast cancer,2,Women's health and pregnancy,4,1,1
+D125,Bunions,2,"Skin, hair and nails",5,1,1
+D135,Carpal tunnel syndrome,2,"Bones, joints and muscles",13,1,1
+D136,Cataract - adult,2,Eye,11,1,1
+D139,Celiac disease – sprue,2,Digestive system,16,1,1
+D140,Cellulitis,2,"Skin, hair and nails",17,1,1
+D145,Cervical cancer,2,Women's health and pregnancy,13,1,1
+D147,Cervical spondylosis,2,"Bones, joints and muscles",14,1,1
+D150,Chickenpox,2,"Skin, hair and nails",14,1,1
+D151,Chikungunya virus,2,"Bones, joints and muscles",9,1,1
+D152,Chlamydia,2,Urinary and kidney,14,1,1
+D156,Cholera,2,Digestive system,17,1,1
+D160,Chronic kidney disease,2,"Skin, hair and nails",31,1,1
+D164,Chronic obstructive pulmonary disease,2,Lungs and breathing,12,1,1
+D167,Chronic thyroiditis (Hashimoto disease),2,"Skin, hair and nails",13,1,1
+D169,Cirrhosis,2,Digestive system,15,1,1
+D172,Colitis,2,Digestive system,15,1,1
+D175,Colorectal cancer,2,Digestive system,13,1,1
+D180,Concussion,2,Head and nervous system,17,1,1
+D191,Crohn disease,2,Digestive system,19,1,1
+D197,Deep vein thrombosis,2,"Bones, joints and muscles",11,1,1
+D201,Dementia,2,Mental health and behaviour,14,1,1
+D202,Dengue fever,2,Digestive system,21,1,1
+D207,Diabetes,2,Urinary and kidney,15,1,1
+D214,Diverticulitis,2,Digestive system,13,1,1
+D234,Endometriosis,2,Digestive system,10,1,1
+D237,Enlarged prostate,2,Urinary and kidney,9,1,1
+D241,Epidermoid cyst,2,"Skin, hair and nails",4,1,1
+D246,Epilepsy,2,"Ear, nose and throat",3,1,1
+D253,Esophagitis,2,"Ear, nose and throat",5,1,1
+D262,Farsightedness,2,Eye,17,1,1
+D263,Fecal impaction,2,Digestive system,25,1,1
+D266,Fibrocystic breasts,2,Women's health and pregnancy,7,1,1
+D277,Gallstones,2,Heart and circulation,18,1,1
+D283,Generalized anxiety disorder,2,Mental health and behaviour,15,1,1
+D284,Genital herpes,2,Digestive system,22,1,1
+D289,Glaucoma,2,Eye,18,1,1
+D297,Gonorrhea,2,Blood and immune system,24,1,1
+D298,Gout,2,"Bones, joints and muscles",12,1,1
+D300,HIV/AIDS,2,Blood and immune system,17,1,1
+D304,Heart attack,2,Mental health and behaviour,17,1,1
+D314,Hepatitis,2,Digestive system,19,1,1
+D316,Hernia,2,Digestive system,8,1,1
+D317,Herniated(slipped) disk,2,"Bones, joints and muscles",17,1,1
+D319,Herpes - oral,2,Mouth and teeth,16,1,1
+D321,Hiatal hernia,2,Digestive system,14,1,1
+D337,Hyperthyroidism,2,Mental health and behaviour,25,1,1
+D349,Impetigo,2,"Skin, hair and nails",9,1,1
+D351,Jaundice,2,Digestive system,14,1,1
+D353,Keratosis pilaris,2,"Skin, hair and nails",8,1,1
+D354,Kidney stones,2,Urinary and kidney,9,1,1
+D368,Low blood pressure,2,Heart and circulation,15,1,1
+D370,Low blood sugar,2,Mental health and behaviour,27,1,1
+D375,Malaria,2,Head and nervous system,21,1,1
+D384,Measles,2,Eye,13,1,1

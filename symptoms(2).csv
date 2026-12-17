@@ -1,0 +1,615 @@
+symptom_rank,symptom_id,symptom,symptom_key,category_draft,source,common_disease_count
+1,S0087,Fatigue(Feeling Tired),fatiguefeeling tired,General body,original data,31
+2,S0027,Nausea and vomiting,nausea and vomiting,Digestive system,original data,28
+3,S0130,fever,fever,General body,original data,28
+4,S0102,Headache,headache,Head and nervous system,original data,21
+5,S0131,Loss of appetite,loss of appetite,Digestive system,original data,17
+6,S0141,Fever-- usually low-grade,fever usually lowgrade,General body,original data,16
+7,S0024,Pain in the abdomen,pain in the abdomen,Digestive system,original data,15
+8,S0203,diarrhea,diarrhea,Digestive system,original data,13
+9,S0242,Sore throat,sore throat,"Ear, nose and throat",original data,12
+10,S0061,Unintentional weight loss,unintentional weight loss,General body,original data,12
+11,S0241,Chills,chills,General body,original data,11
+12,S0025,Fainting/Drowsiness,faintingdrowsiness,Heart and circulation,original data,11
+13,S0089,Shortness of breath,shortness of breath,Lungs and breathing,original data,11
+14,S0058,Cough,cough,Lungs and breathing,original data,10
+15,S0376,Blurred vision,blurred vision,Eye,original data,9
+16,S0362,Vomiting,vomiting,Digestive system,original data,9
+17,S0200,Bloating or abdominal gas,bloating or abdominal gas,Digestive system,original data,8
+18,S0187,Difficulty sleeping,difficulty sleeping,General body,original data,8
+19,S0261,Nasal congestion,nasal congestion,"Ear, nose and throat",original data,8
+20,S0262,Rashes,rashes,"Skin, hair and nails",original data,8
+21,S0080,Blood in the stool,blood in the stool,Digestive system,original data,7
+22,S0209,Constipation,constipation,Digestive system,original data,7
+23,S0120,Excessive sweating,excessive sweating,Mental health and behaviour,original data,7
+24,S0692,"Fatigue, reduced exercise ability",fatigue reduced exercise ability,General body,original data,7
+25,S0721,Fever with chills and sweating,fever with chills and sweating,Mental health and behaviour,original data,7
+26,S0319,Irritability,irritability,Mental health and behaviour,original data,7
+27,S0260,Itching,itching,"Skin, hair and nails",original data,7
+28,S0309,Palpitations,palpitations,Heart and circulation,original data,7
+29,S0185,"Swollen lymph nodes in the neck, under arms, and groin",swollen lymph nodes in the neck under arms and groin,Blood and immune system,original data,7
+30,S0359,chest pain,chest pain,Heart and circulation,original data,7
+31,S0565,Difficulty in thinking,difficulty in thinking,Other or unsorted,original data,6
+32,S0733,Headaches that come and go,headaches that come and go,Head and nervous system,original data,6
+33,S0086,Confusion,confusion,Head and nervous system,original data,5
+34,S0059,Difficulty swallowing liquids and solids,difficulty swallowing liquids and solids,"Ear, nose and throat",original data,5
+35,S0124,Joint pain,joint pain,"Bones, joints and muscles",original data,5
+36,S0243,Mouth and throat ulcers,mouth and throat ulcers,"Ear, nose and throat",original data,5
+37,S0255,Red eyes,red eyes,Eye,original data,5
+38,S0257,Tearing (watery eyes),tearing watery eyes,Eye,original data,5
+39,S0773,Unusual sleepiness or tiredness,unusual sleepiness or tiredness,"Skin, hair and nails",original data,5
+40,S0082,Vomiting blood,vomiting blood,Digestive system,original data,5
+41,S0290,Abdominal cramps,abdominal cramps,Digestive system,original data,4
+42,S0832,Abdominal pain and tenderness in the lower abdomen,abdominal pain and tenderness in the lower abdomen,Digestive system,original data,4
+43,S0742,"Abnormal vaginal bleeding between periods, after intercourse, or after menopause",abnormal vaginal bleeding between periods after intercourse or after menopause,Blood and immune system,original data,4
+44,S0157,Anxiety,anxiety,Mental health and behaviour,original data,4
+45,S0030,Bleeding or spotting from the vagina between periods,bleeding or spotting from the vagina between periods,Blood and immune system,original data,4
+46,S0137,Blood in the urine,blood in the urine,Urinary and kidney,original data,4
+47,S0191,Bone pain or tenderness,bone pain or tenderness,"Bones, joints and muscles",original data,4
+48,S0152,Clay-colored stools,claycolored stools,Digestive system,original data,4
+49,S0079,Decreased urine output,decreased urine output,Urinary and kidney,original data,4
+50,S0054,Difficulty breathing,difficulty breathing,Lungs and breathing,original data,4
+51,S0770,Dry skin,dry skin,"Skin, hair and nails",original data,4
+52,S0267,Excessive thirst,excessive thirst,General body,original data,4
+53,S0934,"Extremely itchy bumps or blisters, most often on the elbows, knees, back, and buttocks",extremely itchy bumps or blisters most often on the elbows knees back and buttocks,"Skin, hair and nails",original data,4
+54,S0158,Feeling dizzy or lightheaded,feeling dizzy or lightheaded,Head and nervous system,original data,4
+55,S0799,Hair loss,hair loss,"Skin, hair and nails",original data,4
+56,S1064,Headache between the eyes,headache between the eyes,Eye,original data,4
+57,S0750,"Headaches, especially in the back of the head",headaches especially in the back of the head,"Bones, joints and muscles",original data,4
+58,S0060,Heartburn,heartburn,Digestive system,original data,4
+59,S0253,Intense itching or burning eyes,intense itching or burning eyes,Eye,original data,4
+60,S0727,Muscle aches and joint stiffness from swelling of the tissue over the joint,muscle aches and joint stiffness from swelling of the tissue over the joint,"Bones, joints and muscles",original data,4
+61,S0761,Muscle pain,muscle pain,"Bones, joints and muscles",original data,4
+62,S0320,Numbness and tingling of hands or feet,numbness and tingling of hands or feet,"Bones, joints and muscles",original data,4
+63,S0696,Numbness or tingling or tingling in the thumb and next two or three fingers of one or both hands,numbness or tingling or tingling in the thumb and next two or three fingers of one or both hands,"Bones, joints and muscles",original data,4
+64,S0899,Pain or burning with urination,pain or burning with urination,Urinary and kidney,original data,4
+65,S1089,Rectal bleeding,rectal bleeding,Blood and immune system,original data,4
+66,S0764,Rectal discharge or pain,rectal discharge or pain,Digestive system,original data,4
+67,S0292,Rectal pain while having a bowel movement (tenesmus),rectal pain while having a bowel movement tenesmus,Digestive system,original data,4
+68,S0264,Runny nose,runny nose,"Ear, nose and throat",original data,4
+69,S0645,"Signs of UTI (such as fever, pain when urinating, and need to urinate often)",signs of uti such as fever pain when urinating and need to urinate often,Urinary and kidney,original data,4
+70,S0265,Sneezing,sneezing,"Ear, nose and throat",original data,4
+71,S0045,Stupor (lack of alertness),stupor lack of alertness,Other or unsorted,original data,4
+72,S0961,Swollen glands,swollen glands,Other or unsorted,original data,4
+73,S0546,Throbbing headache,throbbing headache,Head and nervous system,original data,4
+74,S0745,Vaginal bleeding after douching or intercourse,vaginal bleeding after douching or intercourse,Blood and immune system,original data,4
+75,S0743,"Vaginal discharge that does not stop, and may be pale, watery, pink, brown, bloody, or foul-smelling",vaginal discharge that does not stop and may be pale watery pink brown bloody or foulsmelling,Blood and immune system,original data,4
+76,S0106,Weakness of the face or facial asymmetry,weakness of the face or facial asymmetry,General body,original data,4
+77,S0143,Wheezing,wheezing,Lungs and breathing,original data,4
+78,S0153,Yellowing of skin and whites of the eyes (jaundice),yellowing of skin and whites of the eyes jaundice,Eye,original data,4
+79,S0766,dark urine,dark urine,Urinary and kidney,original data,4
+80,S0115,weakness,weakness,General body,original data,4
+81,S0801,weight gain,weight gain,General body,original data,4
+82,S0301,A lump in or near the anus,a lump in or near the anus,Digestive system,original data,3
+83,S0293,"Abdominal pain, more so in the right, upper part of the abdomen; pain is intense, continuous or stabbing",abdominal pain more so in the right upper part of the abdomen pain is intense continuous or stabbing,Digestive system,original data,3
+84,S0266,Abnormal urine color,abnormal urine color,Urinary and kidney,original data,3
+85,S1026,Bad breath,bad breath,Mouth and teeth,original data,3
+86,S0542,Bladder or bowel problems,bladder or bowel problems,Digestive system,original data,3
+87,S0190,"Bleeding and swelling, (rare) in the gums",bleeding and swelling rare in the gums,Blood and immune system,original data,3
+88,S0879,Body aches,body aches,General body,original data,3
+89,S0360,Burning sensation when urinating,burning sensation when urinating,Urinary and kidney,original data,3
+90,S0284,"Change in sleep patterns, often waking up at night",change in sleep patterns often waking up at night,General body,original data,3
+91,S0139,Chest discomfort,chest discomfort,Other or unsorted,original data,3
+92,S0188,Chest tightness or congestion,chest tightness or congestion,Lungs and breathing,original data,3
+93,S0705,"Cloudy, fuzzy, foggy, or filmy vision",cloudy fuzzy foggy or filmy vision,Eye,original data,3
+94,S0140,Cough that produces mucus -- the mucus may be clear or yellow-green,cough that produces mucus the mucus may be clear or yellowgreen,Lungs and breathing,original data,3
+95,S0788,"Cough, with or without mucus",cough with or without mucus,Lungs and breathing,original data,3
+96,S0312,Coughing up blood,coughing up blood,Lungs and breathing,original data,3
+97,S0707,Double vision,double vision,Eye,original data,3
+98,S0475,"Dry skin all over the body, or areas of bumpy skin on the back of the arms and front of the thighs",dry skin all over the body or areas of bumpy skin on the back of the arms and front of the thighs,"Skin, hair and nails",original data,3
+99,S0877,Eye pain,eye pain,Eye,original data,3
+100,S0159,Fast or irregular heartbeat,fast or irregular heartbeat,Heart and circulation,original data,3
+101,S1212,Fever and chills that come and go,fever and chills that come and go,General body,original data,3
+102,S0875,Foamy appearance of urine,foamy appearance of urine,Urinary and kidney,original data,3
+103,S0345,"Has a body image that is very distorted, is very focused on body weight or shape, and refuse to admit the danger of weight loss",has a body image that is very distorted is very focused on body weight or shape and refuse to admit the danger of weight loss,General body,original data,3
+104,S0192,Heavy menstrual periods,heavy menstrual periods,Women's health and pregnancy,original data,3
+105,S0122,Hoarseness,hoarseness,"Ear, nose and throat",original data,3
+106,S0201,Indigestion,indigestion,Digestive system,original data,3
+107,S0303,Itching in anal,itching in anal,Digestive system,original data,3
+108,S0247,Light sensitivity,light sensitivity,Eye,original data,3
+109,S1025,Long-term pelvic or low back pain that may occur at any time and last for 6 months or more,longterm pelvic or low back pain that may occur at any time and last for 6 months or more,Women's health and pregnancy,original data,3
+110,S0076,Loss of vision,loss of vision,Eye,original data,3
+111,S1128,"Muscle aches in the lower back, buttocks, thighs, or knees",muscle aches in the lower back buttocks thighs or knees,"Bones, joints and muscles",original data,3
+112,S0298,Muscle cramps,muscle cramps,Digestive system,original data,3
+113,S0697,Numbness or tingling of the palm of the hand,numbness or tingling of the palm of the hand,"Bones, joints and muscles",original data,3
+114,S0572,Pain with sexual intercourse,pain with sexual intercourse,General body,original data,3
+115,S0753,Painful sexual intercourse,painful sexual intercourse,Other or unsorted,original data,3
+116,S0254,"Puffy eyelids, most often in the morning",puffy eyelids most often in the morning,Eye,original data,3
+117,S0094,Pustules (small red bumps containing white or yellow pus),pustules small red bumps containing white or yellow pus,"Skin, hair and nails",original data,3
+118,S0142,Shortness of breath that gets worse with activity,shortness of breath that gets worse with activity,Lungs and breathing,original data,3
+119,S0479,Skin redness,skin redness,"Skin, hair and nails",original data,3
+120,S0128,Sleep apnea,sleep apnea,General body,original data,3
+121,S0336,Sleep problems,sleep problems,General body,original data,3
+122,S0090,Sleepiness,sleepiness,General body,original data,3
+123,S0162,Slurred speech or difficulty swallowing,slurred speech or difficulty swallowing,"Ear, nose and throat",original data,3
+124,S0163,Stiffness in the neck,stiffness in the neck,"Bones, joints and muscles",original data,3
+125,S1255,Trouble falling asleep on most nights,trouble falling asleep on most nights,General body,original data,3
+126,S0311,Unconsciousness,unconsciousness,Head and nervous system,original data,3
+127,S1181,"pain get worse when sneezing, coughing, or laughing",pain get worse when sneezing coughing or laughing,"Ear, nose and throat",original data,3
+128,S0746,Abnormal vaginal bleeding after menopause or between periods,abnormal vaginal bleeding after menopause or between periods,Blood and immune system,original data,2
+129,S1153,"Abnormal vaginal discharge with greenish, yellow or foul smelling discharge",abnormal vaginal discharge with greenish yellow or foul smelling discharge,"Ear, nose and throat",original data,2
+130,S0302,Anal pain,anal pain,Digestive system,original data,2
+131,S1298,Anemia,anemia,Blood and immune system,original data,2
+132,S0405,Anxiety and a feeling of doom,anxiety and a feeling of doom,Mental health and behaviour,original data,2
+133,S0136,Back pain,back pain,"Bones, joints and muscles",original data,2
+134,S0646,"Black, tarry stools",black tarry stools,Digestive system,original data,2
+135,S0474,Blisters with oozing and crusting,blisters with oozing and crusting,"Skin, hair and nails",original data,2
+136,S0664,"Breast lump or lump in the armpit that is hard, has uneven edges, and usually does not hurt",breast lump or lump in the armpit that is hard has uneven edges and usually does not hurt,Women's health and pregnancy,original data,2
+137,S0168,Breath odor and metallic taste in the mouth,breath odor and metallic taste in the mouth,"Ear, nose and throat",original data,2
+138,S1133,Bright red or reddish-purple gums,bright red or reddishpurple gums,Mouth and teeth,original data,2
+139,S1266,Bumps may appear on the face and be mistaken for acne,bumps may appear on the face and be mistaken for acne,"Skin, hair and nails",original data,2
+140,S0305,Change in bowel habits,change in bowel habits,Digestive system,original data,2
+141,S0665,"Change in the size, shape, or feel of the breast or nipple",change in the size shape or feel of the breast or nipple,Women's health and pregnancy,original data,2
+142,S0946,Chest pain or pressure (more likely with exercise),chest pain or pressure more likely with exercise,Heart and circulation,original data,2
+143,S0057,"Chest pain, which may increase after eating, or may be felt as pain in the back, neck, and arms",chest pain which may increase after eating or may be felt as pain in the back neck and arms,Mental health and behaviour,original data,2
+144,S0431,Chills and shaking,chills and shaking,General body,original data,2
+145,S0794,"Chronic weight loss, even when eating habits and amounts are normal",chronic weight loss even when eating habits and amounts are normal,Mental health and behaviour,original data,2
+146,S0826,Constant urge to have a bowel movement,constant urge to have a bowel movement,Digestive system,original data,2
+147,S0044,Convulsions (seizures),convulsions seizures,Head and nervous system,original data,2
+148,S0459,Cough with or without sputum (phlegm) production,cough with or without sputum phlegm production,Lungs and breathing,original data,2
+149,S0676,Cramping abdominal pain,cramping abdominal pain,Digestive system,original data,2
+150,S0213,"Crying, feeling sad or hopeless, and possibly withdrawing from other people",crying feeling sad or hopeless and possibly withdrawing from other people,Mental health and behaviour,original data,2
+151,S0129,Dehydration,dehydration,General body,original data,2
+152,S0762,Discharge from the penis or rectum,discharge from the penis or rectum,Digestive system,original data,2
+153,S1116,Discoloration (blue or black if skin is affected; red or bronze if the affected area is beneath the skin),discoloration blue or black if skin is affected red or bronze if the affected area is beneath the skin,"Skin, hair and nails",original data,2
+154,S0466,Discoloration of skin areas exposed to sunlight,discoloration of skin areas exposed to sunlight,"Skin, hair and nails",original data,2
+155,S1028,Dribbling at the end of urinating,dribbling at the end of urinating,Urinary and kidney,original data,2
+156,S0608,Dry mouth,dry mouth,Mouth and teeth,original data,2
+157,S0181,Easy bruising and bleeding,easy bruising and bleeding,Blood and immune system,original data,2
+158,S0798,"Enlarged neck or presence of goiter, which may be the only early symptom",enlarged neck or presence of goiter which may be the only early symptom,"Bones, joints and muscles",original data,2
+159,S0886,Feeling nervous,feeling nervous,General body,original data,2
+160,S0666,"Fluid from the nipple, fluid may be bloody, clear to yellow, green, or look like pus",fluid from the nipple fluid may be bloody clear to yellow green or look like pus,Women's health and pregnancy,original data,2
+161,S0771,Glassy or sunken eyes,glassy or sunken eyes,Eye,original data,2
+162,S0432,Hard stools,hard stools,Digestive system,original data,2
+163,S0525,"Has very high or very low senses of sight, hearing, touch, smell, or taste",has very high or very low senses of sight hearing touch smell or taste,Eye,original data,2
+164,S0830,Headache behind the eyes (typically during fever),headache behind the eyes typically during fever,Eye,original data,2
+165,S0099,Hearing loss,hearing loss,"Ear, nose and throat",original data,2
+166,S0945,Hunger,hunger,Other or unsorted,original data,2
+167,S1029,Incomplete emptying of your bladder,incomplete emptying of your bladder,Urinary and kidney,original data,2
+168,S0055,Increased need to urinate,increased need to urinate,Urinary and kidney,original data,2
+169,S1185,Itching of the lips or skin around the mouth,itching of the lips or skin around the mouth,Mouth and teeth,original data,2
+170,S0449,Joint stiffness,joint stiffness,"Bones, joints and muscles",original data,2
+171,S0446,Joint swelling,joint swelling,"Bones, joints and muscles",original data,2
+172,S0772,Lack of tears,lack of tears,Eye,original data,2
+173,S1088,Leakage of liquid or sudden episodes of watery diarrhea in someone who has chronic (long-term) constipation,leakage of liquid or sudden episodes of watery diarrhea in someone who has chronic longterm constipation,Digestive system,original data,2
+174,S0088,Lethargy,lethargy,General body,original data,2
+175,S0103,Loss of balance,loss of balance,Head and nervous system,original data,2
+176,S0042,Low blood pressure,low blood pressure,Heart and circulation,original data,2
+177,S0240,"Malaise(general discomfortness,ill feeling or uneasiness)",malaisegeneral discomfortnessill feeling or uneasiness,General body,original data,2
+178,S0037,Mood swings,mood swings,Mental health and behaviour,original data,2
+179,S0251,Muscle twitching,muscle twitching,"Skin, hair and nails",original data,2
+180,S0186,Night sweats,night sweats,"Skin, hair and nails",original data,2
+181,S0175,Nosebleeds,nosebleeds,"Ear, nose and throat",original data,2
+182,S0775,Pain in the right upper part of the abdomen,pain in the right upper part of the abdomen,Digestive system,original data,2
+183,S1267,Pain may be felt in the belly area or side of the back,pain may be felt in the belly area or side of the back,Digestive system,original data,2
+184,S1024,Pain with bowel movements,pain with bowel movements,Digestive system,original data,2
+185,S0444,Pale color of the arm or leg (pallor),pale color of the arm or leg pallor,Blood and immune system,original data,2
+186,S0208,Pelvic pain during intercourse,pelvic pain during intercourse,Urinary and kidney,original data,2
+187,S0744,Periods that become heavier and last longer than usual,periods that become heavier and last longer than usual,Women's health and pregnancy,original data,2
+188,S0912,Problem concentrating,problem concentrating,Mental health and behaviour,original data,2
+189,S0028,Rapid heart rate,rapid heart rate,Heart and circulation,original data,2
+190,S0133,Rapid respiratory rate,rapid respiratory rate,Lungs and breathing,original data,2
+191,S1150,Red or swollen opening of penis (urethra),red or swollen opening of penis urethra,Urinary and kidney,original data,2
+192,S0095,Redness around the skin eruptions,redness around the skin eruptions,"Skin, hair and nails",original data,2
+193,S0341,"Redness, painful and hardened tissue in the area of the anus",redness painful and hardened tissue in the area of the anus,Digestive system,original data,2
+194,S0388,Restlessness,restlessness,Mental health and behaviour,original data,2
+195,S0834,Scratchy throat,scratchy throat,"Ear, nose and throat",original data,2
+196,S0038,Shallow breathing,shallow breathing,Lungs and breathing,original data,2
+197,S0456,Skin sores (lesions),skin sores lesions,"Skin, hair and nails",original data,2
+198,S0847,"Skin that slowly becomes blotchy, purple, pale, or red; thin and shiny; swollen; more sweaty",skin that slowly becomes blotchy purple pale or red thin and shiny swollen more sweaty,Blood and immune system,original data,2
+199,S0853,Sleep abnormalities,sleep abnormalities,General body,original data,2
+200,S1322,Slight blurring of vision due to excess oil in tears,slight blurring of vision due to excess oil in tears,Eye,original data,2
+201,S0324,Sore or inflamed tongue,sore or inflamed tongue,Mouth and teeth,original data,2
+202,S0720,"Stools that are foul smelling, oily, or stick to the toilet when flushed",stools that are foul smelling oily or stick to the toilet when flushed,Digestive system,original data,2
+203,S0361,"Swelling (edema) in any area of the body, especially in the legs",swelling edema in any area of the body especially in the legs,"Bones, joints and muscles",original data,2
+204,S0194,Swelling of eye,swelling of eye,Eye,original data,2
+205,S0198,Swelling of feet,swelling of feet,"Bones, joints and muscles",original data,2
+206,S1254,Swollen lymph nodes near the infection,swollen lymph nodes near the infection,Blood and immune system,original data,2
+207,S0342,Tenderness In anus swollen part,tenderness in anus swollen part,Digestive system,original data,2
+208,S0763,Tenderness or pain in the testicles,tenderness or pain in the testicles,Urinary and kidney,original data,2
+209,S0032,Time between periods changes each month,time between periods changes each month,Women's health and pregnancy,original data,2
+210,S0439,Too quick (tachycardia) heart rate,too quick tachycardia heart rate,Heart and circulation,original data,2
+211,S0438,Too slow (bradycardia) heart rate,too slow bradycardia heart rate,Heart and circulation,original data,2
+212,S0215,Trembling or twitching,trembling or twitching,"Skin, hair and nails",original data,2
+213,S1184,"Ulcers in the mouth and throat, and similar sores on the feet, hands, and buttocks",ulcers in the mouth and throat and similar sores on the feet hands and buttocks,"Ear, nose and throat",original data,2
+214,S0179,"Urination changes, such as little or no urine, excessive urination at night, or urination that stops completely",urination changes such as little or no urine excessive urination at night or urination that stops completely,Urinary and kidney,original data,2
+215,S0573,Vaginal discharge,vaginal discharge,Women's health and pregnancy,original data,2
+216,S0726,Warm skin in the area of redness,warm skin in the area of redness,"Skin, hair and nails",original data,2
+217,S0677,"Watery diarrhea, sometimes bloody",watery diarrhea sometimes bloody,Digestive system,original data,2
+218,S0495,easily distracted,easily distracted,Other or unsorted,original data,2
+219,S0430,"pain may be worse when you walk, cough, or make sudden movements",pain may be worse when you walk cough or make sudden movements,Lungs and breathing,original data,2
+220,S0672,"A bony bump at the first toe joint, with decreased movement in the toe site",a bony bump at the first toe joint with decreased movement in the toe site,"Skin, hair and nails",original data,1
+221,S0569,A tender lump on either side of the vaginal opening,a tender lump on either side of the vaginal opening,Women's health and pregnancy,original data,1
+222,S1166,A tight band around the chest,a tight band around the chest,Other or unsorted,original data,1
+223,S0461,Abnormal breathing pattern (breathing out takes more than twice as long as breathing in),abnormal breathing pattern breathing out takes more than twice as long as breathing in,Lungs and breathing,original data,1
+224,S0325,Abnormal or increased menstrual bleeding in females,abnormal or increased menstrual bleeding in females,Blood and immune system,original data,1
+225,S1151,Abnormal uterine bleeding,abnormal uterine bleeding,Blood and immune system,original data,1
+226,S1351,Acne,acne,"Skin, hair and nails","supplement (written by Claude, draft)",1
+227,S0212,Acting nervous,acting nervous,Other or unsorted,original data,1
+228,S0848,"Acting somewhat confused, feeling unable to concentrate, or not thinking clearly",acting somewhat confused feeling unable to concentrate or not thinking clearly,Mental health and behaviour,original data,1
+229,S0533,Acts out with intense tantrums,acts out with intense tantrums,Other or unsorted,original data,1
+230,S0493,Avoids or doesn't like tasks that require mental effort,avoids or doesnt like tasks that require mental effort,Other or unsorted,original data,1
+231,S0509,Be unusually attached to things,be unusually attached to things,General body,original data,1
+232,S0506,"Be very sensitive to sight, hearing, touch, smell, or taste",be very sensitive to sight hearing touch smell or taste,Eye,original data,1
+233,S0507,Be very upset when routines are changed,be very upset when routines are changed,Other or unsorted,original data,1
+234,S0849,"Being drowsy, hard to wake up, or similar changes",being drowsy hard to wake up or similar changes,Other or unsorted,original data,1
+235,S0704,Being sensitive to glare,being sensitive to glare,Eye,original data,1
+236,S0674,"Big toe turned outward toward the other toes and may cross over the second toe, as a result, corns and calluses often develop where the first and second toes overlap",big toe turned outward toward the other toes and may cross over the second toe as a result corns and calluses often develop where the first and second toes overlap,"Skin, hair and nails",original data,1
+237,S1345,Black or tarry stools,black or tarry stools,Digestive system,"supplement (written by Claude, draft)",1
+238,S0097,Blackheads,blackheads,Other or unsorted,original data,1
+239,S1152,Bleeding after sex,bleeding after sex,Blood and immune system,original data,1
+240,S0811,Bleeding from upper or lower gastrointestinal tract,bleeding from upper or lower gastrointestinal tract,Blood and immune system,original data,1
+241,S0427,Bleeding gums,bleeding gums,Blood and immune system,original data,1
+242,S0034,Bleeding that lasts for more days than normal or for more than 7 days,bleeding that lasts for more days than normal or for more than 7 days,Blood and immune system,original data,1
+243,S1038,Blisters around the eyes and nose,blisters around the eyes and nose,Eye,original data,1
+244,S1252,"Blisters that itch are filled with yellow or honey-colored fluid and ooze and crust over, rash that may begin as a single spot but spreads to other areas due to scratching",blisters that itch are filled with yellow or honeycolored fluid and ooze and crust over rash that may begin as a single spot but spreads to other areas due to scratching,"Skin, hair and nails",original data,1
+245,S1344,Bloating,bloating,Digestive system,"supplement (written by Claude, draft)",1
+246,S0549,Blood pressure drop with position that causes dizziness when standing,blood pressure drop with position that causes dizziness when standing,Heart and circulation,original data,1
+247,S1315,Bloodshot eyes,bloodshot eyes,Eye,original data,1
+248,S0949,"Bloody, watery drainage from nose",bloody watery drainage from nose,"Ear, nose and throat",original data,1
+249,S0321,Blue color to the whites of the eyes,blue color to the whites of the eyes,Eye,original data,1
+250,S0462,Bluish color to the lips and face (cyanosis),bluish color to the lips and face cyanosis,Mouth and teeth,original data,1
+251,S0503,Blurts out answers before questions have been completed,blurts out answers before questions have been completed,Mental health and behaviour,original data,1
+252,S1046,Bowel or bladder incontinence,bowel or bladder incontinence,Digestive system,original data,1
+253,S1097,Breast lumps that change in size with the menstrual period,breast lumps that change in size with the menstrual period,Women's health and pregnancy,original data,1
+254,S1095,"Breasts that feel full, swollen, or heavy",breasts that feel full swollen or heavy,Women's health and pregnancy,original data,1
+255,S0482,Breathing difficulty when lying flat,breathing difficulty when lying flat,Mental health and behaviour,original data,1
+256,S0322,Brittle nails,brittle nails,"Skin, hair and nails",original data,1
+257,S0002,Bulge in the groin or scrotum,bulge in the groin or scrotum,Urinary and kidney,original data,1
+258,S1263,Bumps feel like very rough sandpaper,bumps feel like very rough sandpaper,"Skin, hair and nails",original data,1
+259,S1186,Burning near the lips or mouth area,burning near the lips or mouth area,Mouth and teeth,original data,1
+260,S1343,Burning stomach pain,burning stomach pain,Digestive system,"supplement (written by Claude, draft)",1
+261,S0510,Can't start or maintain a conversation,cant start or maintain a conversation,Other or unsorted,original data,1
+262,S0169,Changes in mental status or mood,changes in mental status or mood,Mental health and behaviour,original data,1
+263,S0216,"Changes in muscle tone, especially muscle spasms and uncontrolled movements",changes in muscle tone especially muscle spasms and uncontrolled movements,"Bones, joints and muscles",original data,1
+264,S1081,Chest pain (angina) or other signs of coronary artery disease may be present at a young age,chest pain angina or other signs of coronary artery disease may be present at a young age,Heart and circulation,original data,1
+265,S1019,"Chest pain, which worsens when you breathe in deeply (pleurisy)",chest pain which worsens when you breathe in deeply pleurisy,Heart and circulation,original data,1
+266,S0026,Clammy skin,clammy skin,"Skin, hair and nails",original data,1
+267,S0695,Clumsiness of the hand when gripping objects,clumsiness of the hand when gripping objects,"Bones, joints and muscles",original data,1
+268,S0043,Coma (lack of responsiveness),coma lack of responsiveness,Head and nervous system,original data,1
+269,S0635,Concerns about things that are not true (delusions),concerns about things that are not true delusions,Mental health and behaviour,original data,1
+270,S0224,Conjunctivitis,conjunctivitis,Other or unsorted,original data,1
+271,S1327,Cough lasting more than 3 weeks,cough lasting more than 3 weeks,Lungs and breathing,"supplement (written by Claude, draft)",1
+272,S0457,"Coughing up foul-smelling, greenish or dark phlegm (sputum), or phlegm that contains pus or blood",coughing up foulsmelling greenish or dark phlegm sputum or phlegm that contains pus or blood,"Ear, nose and throat",original data,1
+273,S1080,Cramping of one or both calves when walking,cramping of one or both calves when walking,Digestive system,original data,1
+274,S0217,Crossed eyes,crossed eyes,Eye,original data,1
+275,S0948,Croup-like (barking) cough,crouplike barking cough,Lungs and breathing,original data,1
+276,S0091,Crusting of skin bumps,crusting of skin bumps,"Skin, hair and nails",original data,1
+277,S0876,Crusts that form on the eyelid overnight (most often caused by bacteria),crusts that form on the eyelid overnight most often caused by bacteria,Eye,original data,1
+278,S0346,Cutting food into small pieces or moving them around the plate instead of eating,cutting food into small pieces or moving them around the plate instead of eating,Mental health and behaviour,original data,1
+279,S0092,Cysts,cysts,Other or unsorted,original data,1
+280,S1353,Dark thick patches of skin,dark thick patches of skin,"Skin, hair and nails","supplement (written by Claude, draft)",1
+281,S0204,Darkening of the skin,darkening of the skin,"Skin, hair and nails",original data,1
+282,S0717,Decreased appetite (may also be increased or unchanged),decreased appetite may also be increased or unchanged,Digestive system,original data,1
+283,S0795,Decreased memory,decreased memory,Head and nervous system,original data,1
+284,S0835,"Decreased sensation, numbness, or tingling in the top of the foot or the outer part of the upper or lower leg",decreased sensation numbness or tingling in the top of the foot or the outer part of the upper or lower leg,"Bones, joints and muscles",original data,1
+285,S0323,Desire to eat ice or other non-food things (pica syndrome),desire to eat ice or other nonfood things pica syndrome,Other or unsorted,original data,1
+286,S0512,Develops language slowly or not at all,develops language slowly or not at all,Child growth and development,original data,1
+287,S0718,"Diarrhea, either constant or off and on",diarrhea either constant or off and on,Digestive system,original data,1
+288,S0893,"Diarrhea, which is often watery, non-bloody, large-volume, and occurs many times a day",diarrhea which is often watery nonbloody largevolume and occurs many times a day,Digestive system,original data,1
+289,S0920,Difficulty doing more than one task at a time,difficulty doing more than one task at a time,Other or unsorted,original data,1
+290,S1352,Difficulty getting pregnant,difficulty getting pregnant,Women's health and pregnancy,"supplement (written by Claude, draft)",1
+291,S0161,Difficulty moving the eyes,difficulty moving the eyes,Eye,original data,1
+292,S0706,Difficulty seeing at night or in dim light,difficulty seeing at night or in dim light,Other or unsorted,original data,1
+293,S0921,Difficulty solving problems or making decisions,difficulty solving problems or making decisions,Other or unsorted,original data,1
+294,S0295,"Difficulty swallowing -- choking easily, drooling, or gagging",difficulty swallowing choking easily drooling or gagging,"Ear, nose and throat",original data,1
+295,S0675,Difficulty wearing regular shoes,difficulty wearing regular shoes,Other or unsorted,original data,1
+296,S0304,Discharge from the anus,discharge from the anus,Digestive system,original data,1
+297,S0467,Discoloration of skin (coffee-with-milk-colored spots),discoloration of skin coffeewithmilkcolored spots,"Skin, hair and nails",original data,1
+298,S0513,Doesn't adjust gaze to look at objects that others are looking at,doesnt adjust gaze to look at objects that others are looking at,Other or unsorted,original data,1
+299,S0491,Doesn't follow through on instructions and doesn't finish schoolwork or chores,doesnt follow through on instructions and doesnt finish schoolwork or chores,Child growth and development,original data,1
+300,S0530,Doesn't imitate the actions of others,doesnt imitate the actions of others,Other or unsorted,original data,1
+301,S0490,Doesn't listen when spoken to directly,doesnt listen when spoken to directly,Other or unsorted,original data,1
+302,S0517,Doesn't make friends,doesnt make friends,Other or unsorted,original data,1
+303,S0488,Doesn't pay attention to details or makes careless mistakes,doesnt pay attention to details or makes careless mistakes,Mental health and behaviour,original data,1
+304,S0518,Doesn't play interactive games,doesnt play interactive games,Mental health and behaviour,original data,1
+305,S0515,Doesn't point to show other people objects,doesnt point to show other people objects,Other or unsorted,original data,1
+306,S0514,Doesn't refer to self the right way,doesnt refer to self the right way,Child growth and development,original data,1
+307,S0524,Doesn't startle at loud noises,doesnt startle at loud noises,Other or unsorted,original data,1
+308,S0988,Drainage of fluid from the ear,drainage of fluid from the ear,"Ear, nose and throat",original data,1
+309,S1020,Dry cough,dry cough,Lungs and breathing,original data,1
+310,S0904,Dry or sticky mouth,dry or sticky mouth,Mouth and teeth,original data,1
+311,S0476,Ear discharge or bleeding,ear discharge or bleeding,Blood and immune system,original data,1
+312,S0986,Ear discomfort or pain in one or both ears,ear discomfort or pain in one or both ears,"Ear, nose and throat",original data,1
+313,S1302,"Ear pain deep inside the ear, pain may get worse when you move your head",ear pain deep inside the ear pain may get worse when you move your head,"Ear, nose and throat",original data,1
+314,S0810,"Easy bruising and abnormal bleeding, most often from swollen veins in the digestive tract",easy bruising and abnormal bleeding most often from swollen veins in the digestive tract,Blood and immune system,original data,1
+315,S1002,Easy scarring and poor wound healing,easy scarring and poor wound healing,"Skin, hair and nails",original data,1
+316,S0626,Eats alone (in secret),eats alone in secret,Other or unsorted,original data,1
+317,S0625,Eats even though not hungry,eats even though not hungry,Other or unsorted,original data,1
+318,S0623,Eats food very fast each time,eats food very fast each time,Other or unsorted,original data,1
+319,S0621,Eats large amounts of food in a short period,eats large amounts of food in a short period,Women's health and pregnancy,original data,1
+320,S0781,"Enlarged lymph nodes, liver, or spleen",enlarged lymph nodes liver or spleen,Blood and immune system,original data,1
+321,S0118,Enlarged tongue,enlarged tongue,Mouth and teeth,original data,1
+322,S0732,Episodes of confusion,episodes of confusion,Head and nervous system,original data,1
+323,S1340,"Excess body fat, especially around the waist",excess body fat especially around the waist,General body,"supplement (written by Claude, draft)",1
+324,S1286,Excess growth of breast tissue,excess growth of breast tissue,Women's health and pregnancy,original data,1
+325,S1350,Excess hair on the face or body,excess hair on the face or body,"Skin, hair and nails","supplement (written by Claude, draft)",1
+326,S0628,Excess involvement in activities,excess involvement in activities,Other or unsorted,original data,1
+327,S0291,Excessive gas,excessive gas,Digestive system,original data,1
+328,S0347,"Exercising all the time, even when the weather is bad, they are hurt, or their schedule is busy",exercising all the time even when the weather is bad they are hurt or their schedule is busy,Other or unsorted,original data,1
+329,S1086,Eye strain,eye strain,Eye,original data,1
+330,S1328,Fast breathing,fast breathing,Lungs and breathing,"supplement (written by Claude, draft)",1
+331,S0308,Feeling anxious,feeling anxious,Mental health and behaviour,original data,1
+332,S0613,Feeling like the world is spinning around you,feeling like the world is spinning around you,General body,original data,1
+333,S0612,Feeling like you are spinning or moving,feeling like you are spinning or moving,General body,original data,1
+334,S0852,"Feeling like you have ""lost time""",feeling like you have lost time,General body,original data,1
+335,S0551,Feeling of incomplete bladder emptying,feeling of incomplete bladder emptying,Urinary and kidney,original data,1
+336,S0887,"Feeling that you need to pass stools, even though your bowels are already empty (tenesmus), it may involve straining, pain, and cramping",feeling that you need to pass stools even though your bowels are already empty tenesmus it may involve straining pain and cramping,Digestive system,original data,1
+337,S1256,Feeling tired during the day or falling asleep during the day,feeling tired during the day or falling asleep during the day,Urinary and kidney,original data,1
+338,S0318,"Feeling weak or tired more often than usual, or with exercise",feeling weak or tired more often than usual or with exercise,General body,original data,1
+339,S1332,Feeling worthless or guilty,feeling worthless or guilty,Mental health and behaviour,"supplement (written by Claude, draft)",1
+340,S0627,"Feels guilty, disgusted, ashamed, or depressed after eating so much",feels guilty disgusted ashamed or depressed after eating so much,Mental health and behaviour,original data,1
+341,S0497,Fidgets or squirms in seat,fidgets or squirms in seat,Mental health and behaviour,original data,1
+342,S1331,Flashing lights or zigzag lines before the headache,flashing lights or zigzag lines before the headache,Eye,"supplement (written by Claude, draft)",1
+343,S0807,Fluid buildup in the legs (edema) and in the abdomen (ascites),fluid buildup in the legs edema and in the abdomen ascites,Digestive system,original data,1
+344,S1101,Flushed face,flushed face,General body,original data,1
+345,S0288,Forgetting details about current events,forgetting details about current events,Head and nervous system,original data,1
+346,S0922,"Forgetting names of familiar people, recent events, or conversations",forgetting names of familiar people recent events or conversations,Head and nervous system,original data,1
+347,S0712,Foul or strong urine odor,foul or strong urine odor,Urinary and kidney,original data,1
+348,S0713,Frequent and strong urge to urinate,frequent and strong urge to urinate,Urinary and kidney,original data,1
+349,S0711,Frequent changes in eyeglass prescriptions,frequent changes in eyeglass prescriptions,Other or unsorted,original data,1
+350,S0789,Frequent respiratory infections,frequent respiratory infections,Lungs and breathing,original data,1
+351,S0534,Gets stuck on a single topic or task,gets stuck on a single topic or task,Other or unsorted,original data,1
+352,S0279,Getting lost on familiar routes,getting lost on familiar routes,Mental health and behaviour,original data,1
+353,S0348,Going to the bathroom right after meals,going to the bathroom right after meals,Other or unsorted,original data,1
+354,S0689,"Gray color as healing starts on the sores developed on the inner surface of the cheeks and lips, tongue, upper surface of the mouth, and the base of the gums",gray color as healing starts on the sores developed on the inner surface of the cheeks and lips tongue upper surface of the mouth and the base of the gums,Mouth and teeth,original data,1
+355,S0878,Gritty feeling in the eyes,gritty feeling in the eyes,Eye,original data,1
+356,S1134,"Gums that are tender when touched, but otherwise painless",gums that are tender when touched but otherwise painless,Mouth and teeth,original data,1
+357,S0172,Hand tremor,hand tremor,"Bones, joints and muscles",original data,1
+358,S0535,Has a short attention span,has a short attention span,Mental health and behaviour,original data,1
+359,S0504,Has problems awaiting their turn,has problems awaiting their turn,Other or unsorted,original data,1
+360,S0489,Has problems focusing during tasks or play,has problems focusing during tasks or play,Urinary and kidney,original data,1
+361,S0492,Has problems organizing tasks and activities,has problems organizing tasks and activities,Other or unsorted,original data,1
+362,S0500,Has problems playing or working quietly,has problems playing or working quietly,Other or unsorted,original data,1
+363,S0536,Has very narrow interests,has very narrow interests,Other or unsorted,original data,1
+364,S0238,Having an unusual temper or agitation,having an unusual temper or agitation,Mental health and behaviour,original data,1
+365,S0296,Head drop due to weakness of the neck muscles,head drop due to weakness of the neck muscles,"Bones, joints and muscles",original data,1
+366,S0737,"Headache in one or more parts of the head, may seem like a migraine",headache in one or more parts of the head may seem like a migraine,Head and nervous system,original data,1
+367,S1330,Headache on one side of the head,headache on one side of the head,Head and nervous system,"supplement (written by Claude, draft)",1
+368,S1087,Headache while reading,headache while reading,Child growth and development,original data,1
+369,S1162,"Headaches, throbbing, daily, irregular and worse in the morning",headaches throbbing daily irregular and worse in the morning,Head and nervous system,original data,1
+370,S1242,Heat intolerance,heat intolerance,Other or unsorted,original data,1
+371,S0033,Heavier bleeding,heavier bleeding,Blood and immune system,original data,1
+372,S0174,High blood pressure,high blood pressure,Heart and circulation,original data,1
+373,S0259,Hives (especially over the neck and face),hives especially over the neck and face,"Skin, hair and nails",original data,1
+374,S0036,Hot flashes,hot flashes,Women's health and pregnancy,original data,1
+375,S0809,"In men, impotence, shrinking of the testicles, and breast swelling",in men impotence shrinking of the testicles and breast swelling,Urinary and kidney,original data,1
+376,S0165,Inability to pass urine,inability to pass urine,Urinary and kidney,original data,1
+377,S0642,Inability to urinate except in certain positions,inability to urinate except in certain positions,Urinary and kidney,original data,1
+378,S1148,Increased appetite,increased appetite,Digestive system,original data,1
+379,S1247,Infertility,infertility,Other or unsorted,original data,1
+380,S1346,Intense itching that is worse at night,intense itching that is worse at night,"Skin, hair and nails","supplement (written by Claude, draft)",1
+381,S0643,Interruption of the urine stream,interruption of the urine stream,Mental health and behaviour,original data,1
+382,S0505,Interrupts or intrudes on others,interrupts or intrudes on others,Mental health and behaviour,original data,1
+383,S1207,Intestinal infection,intestinal infection,Digestive system,original data,1
+384,S0800,Intolerance to cold,intolerance to cold,General body,original data,1
+385,S1349,Irregular or missed periods,irregular or missed periods,Women's health and pregnancy,"supplement (written by Claude, draft)",1
+386,S0440,"Irregular, uneven, possibly with extra or skipped heart beats",irregular uneven possibly with extra or skipped heart beats,Heart and circulation,original data,1
+387,S0538,Is aggressive toward others or self,is aggressive toward others or self,Mental health and behaviour,original data,1
+388,S0622,Is not able to control overeating,is not able to control overeating,Mental health and behaviour,original data,1
+389,S0501,"Is often ""on the go,"" acts as if ""driven by a motor""",is often on the go acts as if driven by a motor,Other or unsorted,original data,1
+390,S0537,Is overactive or very passive,is overactive or very passive,Other or unsorted,original data,1
+391,S0519,Is withdrawn from social activity,is withdrawn from social activity,Other or unsorted,original data,1
+392,S0523,Isn't able to show empathy,isnt able to show empathy,Other or unsorted,original data,1
+393,S1342,Joint or back pain,joint or back pain,"Bones, joints and muscles","supplement (written by Claude, draft)",1
+394,S0624,Keeps eating even when full (gorging) or until uncomfortably full,keeps eating even when full gorging or until uncomfortably full,Mental health and behaviour,original data,1
+395,S0632,Lack of self-control and reckless behavior,lack of selfcontrol and reckless behavior,Mental health and behaviour,original data,1
+396,S0719,"Lactose intolerance (common when the person is diagnosed, often goes away after treatment)",lactose intolerance common when the person is diagnosed often goes away after treatment,Other or unsorted,original data,1
+397,S0498,Leaves their seat when they should stay in their seat,leaves their seat when they should stay in their seat,Other or unsorted,original data,1
+398,S0250,Lightheadedness,lightheadedness,Other or unsorted,original data,1
+399,S0629,Little need for sleep,little need for sleep,General body,original data,1
+400,S0281,Losing interest in things previously enjoyed and being in a flat mood,losing interest in things previously enjoyed and being in a flat mood,Mental health and behaviour,original data,1
+401,S0925,"Losing interest in things previously enjoyed, flat mood",losing interest in things previously enjoyed flat mood,Mental health and behaviour,original data,1
+402,S0481,Loss of ability to exercise,loss of ability to exercise,Other or unsorted,original data,1
+403,S1339,Loss of balance or coordination,loss of balance or coordination,Head and nervous system,"supplement (written by Claude, draft)",1
+404,S0708,Loss of color intensity,loss of color intensity,Eye,original data,1
+405,S0615,Loss of feeling (sensation) in hands and feet,loss of feeling sensation in hands and feet,"Bones, joints and muscles",original data,1
+406,S0610,Loss of sense of taste,loss of sense of taste,"Ear, nose and throat",original data,1
+407,S0326,Loss of sexual desire,loss of sexual desire,Other or unsorted,original data,1
+408,S1335,Loss of smell,loss of smell,"Ear, nose and throat","supplement (written by Claude, draft)",1
+409,S1341,Loud snoring,loud snoring,"Ear, nose and throat","supplement (written by Claude, draft)",1
+410,S1163,"Low back pain, radiating along both legs",low back pain radiating along both legs,"Bones, joints and muscles",original data,1
+411,S1288,Lump or swelling in either testicle,lump or swelling in either testicle,Urinary and kidney,original data,1
+412,S0526,May find normal noises painful and hold their hands over their ears,may find normal noises painful and hold their hands over their ears,"Ear, nose and throat",original data,1
+413,S0529,May have a very high or very low response to pain,may have a very high or very low response to pain,General body,original data,1
+414,S0520,"May not respond to eye contact or smiles, or may avoid eye contact",may not respond to eye contact or smiles or may avoid eye contact,Eye,original data,1
+415,S0521,May treat others as objects,may treat others as objects,Other or unsorted,original data,1
+416,S0527,May withdraw from physical contact because it's too stimulating or overwhelming,may withdraw from physical contact because its too stimulating or overwhelming,Other or unsorted,original data,1
+417,S0850,Memory loss (amnesia) of events before the injury or right after,memory loss amnesia of events before the injury or right after,Head and nervous system,original data,1
+418,S1021,Menstrual bleeding that is not regular or predictable,menstrual bleeding that is not regular or predictable,Blood and immune system,original data,1
+419,S0282,Misplacing items,misplacing items,Mental health and behaviour,original data,1
+420,S0991,Mouth sores,mouth sores,Mouth and teeth,original data,1
+421,S1066,Mouth twitching,mouth twitching,Mouth and teeth,original data,1
+422,S1309,Movement of the lens of the eye from its normal position (dislocation),movement of the lens of the eye from its normal position dislocation,Eye,original data,1
+423,S0545,Muscle spasms,muscle spasms,"Bones, joints and muscles",original data,1
+424,S0833,Narrow stools,narrow stools,Digestive system,original data,1
+425,S0748,Neck stiffness that gets worse over time,neck stiffness that gets worse over time,"Bones, joints and muscles",original data,1
+426,S1030,Needing to urinate 2 or more times per night,needing to urinate 2 or more times per night,Urinary and kidney,original data,1
+427,S1243,Nervousness,nervousness,Other or unsorted,original data,1
+428,S0210,No longer being able to pass gas,no longer being able to pass gas,Digestive system,original data,1
+429,S0966,Not feeling hungry and not eating,not feeling hungry and not eating,Mental health and behaviour,original data,1
+430,S1257,Not feeling refreshed when you wake up,not feeling refreshed when you wake up,General body,original data,1
+431,S1008,Numbness and tingling of fingers and toes,numbness and tingling of fingers and toes,"Bones, joints and muscles",original data,1
+432,S0739,Numbness in an area of the body,numbness in an area of the body,Head and nervous system,original data,1
+433,S0749,Numbness or abnormal sensations in the shoulders or arms,numbness or abnormal sensations in the shoulders or arms,"Bones, joints and muscles",original data,1
+434,S0494,Often loses things,often loses things,Other or unsorted,original data,1
+435,S1329,Often no symptoms until blood pressure is very high,often no symptoms until blood pressure is very high,Heart and circulation,"supplement (written by Claude, draft)",1
+436,S1251,"One or many blisters that are filled with pus and easy to pop, in infants, the skin is reddish or raw-looking where a blister has broken",one or many blisters that are filled with pus and easy to pop in infants the skin is reddish or rawlooking where a blister has broken,"Skin, hair and nails",original data,1
+437,S0686,"One or more painful, red spots or bumps that develops into an open ulcer",one or more painful red spots or bumps that develops into an open ulcer,"Skin, hair and nails",original data,1
+438,S1301,Ongoing drainage from the ear that is yellow or green and smells bad,ongoing drainage from the ear that is yellow or green and smells bad,"Ear, nose and throat",original data,1
+439,S0638,Pain during urination (dysuria),pain during urination dysuria,Urinary and kidney,original data,1
+440,S0164,Pain in the arms or legs,pain in the arms or legs,"Bones, joints and muscles",original data,1
+441,S1149,Pain in the hands or wrists due to tendon inflammation,pain in the hands or wrists due to tendon inflammation,"Bones, joints and muscles",original data,1
+442,S1115,"Pain in the right upper or middle upper abdomen for at least 30 minutes, the pain may be constant or cramping, it can feel sharp or dull",pain in the right upper or middle upper abdomen for at least 30 minutes the pain may be constant or cramping it can feel sharp or dull,Digestive system,original data,1
+443,S0154,"Pain in the shoulder, arm, neck, jaw, back, or belly area",pain in the shoulder arm neck jaw back or belly area,Digestive system,original data,1
+444,S0767,Pain in the upper right abdomen that may radiate to the back,pain in the upper right abdomen that may radiate to the back,Digestive system,original data,1
+445,S0699,Pain in the wrist or hand in one or both hands,pain in the wrist or hand in one or both hands,"Bones, joints and muscles",original data,1
+446,S0315,Pain in throat,pain in throat,"Ear, nose and throat",original data,1
+447,S1268,"Pain may move to the groin area (groin pain), testicles (testicle pain) in men, and labia (vaginal pain) in women",pain may move to the groin area groin pain testicles testicle pain in men and labia vaginal pain in women,Urinary and kidney,original data,1
+448,S0751,Pain on the inside of the shoulder blade and shoulder pain,pain on the inside of the shoulder blade and shoulder pain,"Bones, joints and muscles",original data,1
+449,S0768,"Pain on the upper right side or upper middle part of the abdomen, it may also be felt in the back or below the right shoulder blade, the pain may come and go and feel sharp, cramp-like, or dull",pain on the upper right side or upper middle part of the abdomen it may also be felt in the back or below the right shoulder blade the pain may come and go and feel sharp cramplike or dull,Digestive system,original data,1
+450,S1094,"Pain or discomfort in both breasts that may come and go with your period, but may last through the whole month",pain or discomfort in both breasts that may come and go with your period but may last through the whole month,Women's health and pregnancy,original data,1
+451,S1096,Pain or discomfort under the arms,pain or discomfort under the arms,"Bones, joints and muscles",original data,1
+452,S1334,"Pain or pressure in the face around the eyes, nose, and cheeks",pain or pressure in the face around the eyes nose and cheeks,"Ear, nose and throat","supplement (written by Claude, draft)",1
+453,S0722,Pain or tenderness in the affected area,pain or tenderness in the affected area,"Bones, joints and muscles",original data,1
+454,S0673,"Pain over the joint, which pressure from shoes makes worse",pain over the joint which pressure from shoes makes worse,"Bones, joints and muscles",original data,1
+455,S0698,Pain that extends to the elbow,pain that extends to the elbow,"Bones, joints and muscles",original data,1
+456,S0151,Pain that spreads to your back or below your right shoulder blade,pain that spreads to your back or below your right shoulder blade,"Bones, joints and muscles",original data,1
+457,S0207,Painful menstrual periods,painful menstrual periods,Women's health and pregnancy,original data,1
+458,S1023,"Painful periods -- Cramps or pain in your lower belly may begin a week or two before your period, cramps may be steady and range from dull to severe",painful periods cramps or pain in your lower belly may begin a week or two before your period cramps may be steady and range from dull to severe,Digestive system,original data,1
+459,S1172,Painless bright red blood from the rectum,painless bright red blood from the rectum,Digestive system,original data,1
+460,S0022,Pale skin,pale skin,Blood and immune system,original data,1
+461,S0960,Pale skin due to anemia (pallor),pale skin due to anemia pallor,Blood and immune system,original data,1
+462,S0182,Paleness,paleness,Blood and immune system,original data,1
+463,S0093,Papules (small red bumps),papules small red bumps,"Skin, hair and nails",original data,1
+464,S0031,Periods that occur less than 28 days apart (more common) or more than 35 days apart,periods that occur less than 28 days apart more common or more than 35 days apart,Women's health and pregnancy,original data,1
+465,S0176,Persistent hiccups,persistent hiccups,Digestive system,original data,1
+466,S0924,"Personality changes and loss of social skills, which can lead to inappropriate behaviors",personality changes and loss of social skills which can lead to inappropriate behaviors,Mental health and behaviour,original data,1
+467,S0226,Pneumonia(lung infection),pneumonialung infection,Lungs and breathing,original data,1
+468,S0630,Poor judgment,poor judgment,Other or unsorted,original data,1
+469,S0631,Poor temper control,poor temper control,Mental health and behaviour,original data,1
+470,S0531,Prefers solitary or ritualistic play,prefers solitary or ritualistic play,Mental health and behaviour,original data,1
+471,S0522,Prefers to be alone rather than with others,prefers to be alone rather than with others,Other or unsorted,original data,1
+472,S0900,Pressure or cramping in the lower middle abdomen or back,pressure or cramping in the lower middle abdomen or back,Digestive system,original data,1
+473,S0755,Pressure or heaviness in the pelvis,pressure or heaviness in the pelvis,Other or unsorted,original data,1
+474,S0714,"Pressure, pain, or spasms in your back or the lower part of your belly",pressure pain or spasms in your back or the lower part of your belly,Digestive system,original data,1
+475,S1126,"Problems falling or staying asleep, or sleep that is restless and unsatisfying",problems falling or staying asleep or sleep that is restless and unsatisfying,Mental health and behaviour,original data,1
+476,S0709,Problems seeing shapes against a background or the difference between shades of colors,problems seeing shapes against a background or the difference between shades of colors,Eye,original data,1
+477,S0700,Problems with fine finger movements (coordination) in one or both hands,problems with fine finger movements coordination in one or both hands,"Bones, joints and muscles",original data,1
+478,S0263,Problems with smell,problems with smell,"Ear, nose and throat",original data,1
+479,S1325,Prolonged high fever that rises day by day,prolonged high fever that rises day by day,General body,"supplement (written by Claude, draft)",1
+480,S0252,Prolonged muscle spasms(tetany),prolonged muscle spasmstetany,"Bones, joints and muscles",original data,1
+481,S0421,Prominent or bulging eyes,prominent or bulging eyes,Eye,original data,1
+482,S0460,Pulling in of the skin between the ribs when breathing (intercostal retractions),pulling in of the skin between the ribs when breathing intercostal retractions,Lungs and breathing,original data,1
+483,S1139,Rainbow-like halos around lights,rainbowlike halos around lights,Other or unsorted,original data,1
+484,S0634,Rapid speech,rapid speech,Child growth and development,original data,1
+485,S0935,Rashes that are usually the same size and shape on both sides,rashes that are usually the same size and shape on both sides,"Skin, hair and nails",original data,1
+486,S0477,Raw areas of the skin from scratching,raw areas of the skin from scratching,"Skin, hair and nails",original data,1
+487,S0671,"Red, thickened skin along the inside edge at the base of the big toe",red thickened skin along the inside edge at the base of the big toe,"Skin, hair and nails",original data,1
+488,S0669,Reddish or purplish color in a circle around spider bite,reddish or purplish color in a circle around spider bite,Other or unsorted,original data,1
+489,S0448,Redness and warmth of the skin around a joint,redness and warmth of the skin around a joint,"Skin, hair and nails",original data,1
+490,S0808,Redness on the palms of the hands,redness on the palms of the hands,"Skin, hair and nails",original data,1
+491,S0447,Reduced ability to move the joint,reduced ability to move the joint,"Bones, joints and muscles",original data,1
+492,S0344,Refuses to keep their weight at what is considered normal for their age and height (15% or more below the normal weight),refuses to keep their weight at what is considered normal for their age and height 15 or more below the normal weight,"Bones, joints and muscles",original data,1
+493,S0349,Refusing to eat around other people,refusing to eat around other people,Other or unsorted,original data,1
+494,S0508,Repeat body movements over and over,repeat body movements over and over,Other or unsorted,original data,1
+495,S0540,Repeats body movements,repeats body movements,Other or unsorted,original data,1
+496,S0516,"Repeats words or memorized passages, such as commercials",repeats words or memorized passages such as commercials,Other or unsorted,original data,1
+497,S1127,Restlessness when awake,restlessness when awake,Mental health and behaviour,original data,1
+498,S1348,Ring shaped red scaly patch,ring shaped red scaly patch,"Skin, hair and nails","supplement (written by Claude, draft)",1
+499,S1326,Rose coloured spots on the chest or belly,rose coloured spots on the chest or belly,"Skin, hair and nails","supplement (written by Claude, draft)",1
+500,S0528,"Rubs surfaces, mouths or licks objects",rubs surfaces mouths or licks objects,Other or unsorted,original data,1
+501,S0499,Runs about or climbs when they shouldn't be doing so,runs about or climbs when they shouldnt be doing so,"Bones, joints and muscles",original data,1
+502,S1061,Scaly skin patches,scaly skin patches,"Skin, hair and nails",original data,1
+503,S0096,Scarring of the skin,scarring of the skin,"Skin, hair and nails",original data,1
+504,S0851,"Seeing flashing lights, light sensitivity",seeing flashing lights light sensitivity,Eye,original data,1
+505,S0710,Seeing halos around lights,seeing halos around lights,Other or unsorted,original data,1
+506,S0987,Sensation of fullness or stuffiness in the ears,sensation of fullness or stuffiness in the ears,"Ear, nose and throat",original data,1
+507,S1052,"Sensations may be tingling, smelling an odor that is not actually there, or emotional changes",sensations may be tingling smelling an odor that is not actually there or emotional changes,"Ear, nose and throat",original data,1
+508,S0919,"Sensitivity to light, sound, touch",sensitivity to light sound touch,Other or unsorted,original data,1
+509,S0077,Severe pain in the throat,severe pain in the throat,"Ear, nose and throat",original data,1
+510,S0078,"Severe pain or burning in the nose, eyes, ears, lips, or tongue",severe pain or burning in the nose eyes ears lips or tongue,Eye,original data,1
+511,S0827,"Sharp chest or shoulder pain, made worse by a deep breath or a cough",sharp chest or shoulder pain made worse by a deep breath or a cough,Lungs and breathing,original data,1
+512,S1136,Shiny appearance to gums,shiny appearance to gums,Mouth and teeth,original data,1
+513,S0539,Shows a strong need for things being the same,shows a strong need for things being the same,Other or unsorted,original data,1
+514,S0532,Shows little pretend or imaginative play,shows little pretend or imaginative play,Other or unsorted,original data,1
+515,S0227,Sinusitis(sinus infection),sinusitissinus infection,"Ear, nose and throat",original data,1
+516,S0478,"Skin color changes, such as more or less color than the normal skin tone",skin color changes such as more or less color than the normal skin tone,"Skin, hair and nails",original data,1
+517,S0723,Skin redness or inflammation that gets bigger as the infection spreads,skin redness or inflammation that gets bigger as the infection spreads,"Skin, hair and nails",original data,1
+518,S0724,"Skin sore or rash that starts suddenly, and grows quickly in the first 24 hours",skin sore or rash that starts suddenly and grows quickly in the first 24 hours,"Skin, hair and nails",original data,1
+519,S1085,Skin sores (lesions) that are red and swollen and range from 5 to 20 cm in diameter,skin sores lesions that are red and swollen and range from 5 to 20 cm in diameter,"Skin, hair and nails",original data,1
+520,S1253,"Skin sores on the face, lips, arms, or legs that spread to other areas",skin sores on the face lips arms or legs that spread to other areas,Mouth and teeth,original data,1
+521,S0903,Skin that feels warm to the touch,skin that feels warm to the touch,"Skin, hair and nails",original data,1
+522,S1264,Skin-colored bumps are the size of a grain of sand,skincolored bumps are the size of a grain of sand,"Skin, hair and nails",original data,1
+523,S1265,Slight pinkness may be seen around some bumps,slight pinkness may be seen around some bumps,"Skin, hair and nails",original data,1
+524,S0134,"Slow, sluggish movement",slow sluggish movement,Other or unsorted,original data,1
+525,S1031,Slowed or delayed start of the urinary stream,slowed or delayed start of the urinary stream,Urinary and kidney,original data,1
+526,S0567,Sluggishness,sluggishness,Other or unsorted,original data,1
+527,S1262,"Small bumps that look like ""goose bumps"" on the back of the upper arms and thighs",small bumps that look like goose bumps on the back of the upper arms and thighs,"Skin, hair and nails",original data,1
+528,S0802,Small or shrunken thyroid gland (late in the disease),small or shrunken thyroid gland late in the disease,Other or unsorted,original data,1
+529,S0688,"Small size (most often under one third inch or 1 centimeter across) sores on the inner surface of the cheeks and lips, tongue, upper surface of the mouth, and the base of the gums",small size most often under one third inch or 1 centimeter across sores on the inner surface of the cheeks and lips tongue upper surface of the mouth and the base of the gums,Mouth and teeth,original data,1
+530,S0806,"Small, red spider-like blood vessels on the skin",small red spiderlike blood vessels on the skin,"Skin, hair and nails",original data,1
+531,S1090,"Small, semi-formed stools",small semiformed stools,Digestive system,original data,1
+532,S1168,Something heavy sitting on your chest,something heavy sitting on your chest,Other or unsorted,original data,1
+533,S1167,Squeezing or heavy pressure on chest,squeezing or heavy pressure on chest,Other or unsorted,original data,1
+534,S1241,Stomach pain on the left side,stomach pain on the left side,Digestive system,original data,1
+535,S0586,"Stool abnormalities, including fatty stools that appear pale in color, frothy stools, and abnormally foul-smelling stools",stool abnormalities including fatty stools that appear pale in color frothy stools and abnormally foulsmelling stools,Blood and immune system,original data,1
+536,S1091,Straining when trying to pass stools,straining when trying to pass stools,Digestive system,original data,1
+537,S0256,Stringy eye discharge,stringy eye discharge,Eye,original data,1
+538,S0901,"Strong need to urinate often, even right after the bladder has been emptied",strong need to urinate often even right after the bladder has been emptied,Urinary and kidney,original data,1
+539,S1337,Sudden severe headache,sudden severe headache,Head and nervous system,"supplement (written by Claude, draft)",1
+540,S1338,Sudden trouble seeing in one or both eyes,sudden trouble seeing in one or both eyes,Eye,"supplement (written by Claude, draft)",1
+541,S1321,Swelling and redness of eyelid edges,swelling and redness of eyelid edges,Eye,original data,1
+542,S0178,"Swelling due to the body keeping in fluid (may be seen in the legs, ankles, and feet)",swelling due to the body keeping in fluid may be seen in the legs ankles and feet,"Bones, joints and muscles",original data,1
+543,S1009,Swelling in the joints caused by too much uric acid (gout),swelling in the joints caused by too much uric acid gout,"Bones, joints and muscles",original data,1
+544,S0199,Swelling of abdomen,swelling of abdomen,Digestive system,original data,1
+545,S0196,Swelling of arms,swelling of arms,"Bones, joints and muscles",original data,1
+546,S0197,Swelling of hands,swelling of hands,"Bones, joints and muscles",original data,1
+547,S0195,Swelling of legs,swelling of legs,"Bones, joints and muscles",original data,1
+548,S0193,Swelling of the face,swelling of the face,General body,original data,1
+549,S1208,Swelling of the surface of the skin into red- or skin-colored welts (called wheals) with clearly defined edges,swelling of the surface of the skin into red or skincolored welts called wheals with clearly defined edges,"Skin, hair and nails",original data,1
+550,S1102,"Swelling, called generalized edema, from fluids held in the body",swelling called generalized edema from fluids held in the body,General body,original data,1
+551,S1135,Swollen gums,swollen gums,Mouth and teeth,original data,1
+552,S0306,Swollen lymph nodes in the groin or anal region,swollen lymph nodes in the groin or anal region,Blood and immune system,original data,1
+553,S1336,Swollen tonsils with white patches,swollen tonsils with white patches,"Ear, nose and throat","supplement (written by Claude, draft)",1
+554,S0765,"Symptoms of pelvic inflammatory disease (PID), salpingitis (inflammation of the fallopian tubes), or liver inflammation similar to hepatitis",symptoms of pelvic inflammatory disease pid salpingitis inflammation of the fallopian tubes or liver inflammation similar to hepatitis,Digestive system,original data,1
+555,S0923,Taking longer to do more difficult mental activities,taking longer to do more difficult mental activities,Other or unsorted,original data,1
+556,S0502,Talks all the time,talks all the time,Other or unsorted,original data,1
+557,S1036,Tender or sore skin,tender or sore skin,"Skin, hair and nails",original data,1
+558,S0035,Tenderness and dryness of the vagina,tenderness and dryness of the vagina,Women's health and pregnancy,original data,1
+559,S1033,"Tenderness and swelling of the skin on the arms, legs, or sometimes the joints (most often on both sides of the body)",tenderness and swelling of the skin on the arms legs or sometimes the joints most often on both sides of the body,"Skin, hair and nails",original data,1
+560,S0965,"Tenderness, usually in the left lower part of the abdomen",tenderness usually in the left lower part of the abdomen,Digestive system,original data,1
+561,S0864,"The ""red eye"" glow (red reflex) of the pupil is missing in photos, or is different between the 2 eyes",the red eye glow red reflex of the pupil is missing in photos or is different between the 2 eyes,Eye,original data,1
+562,S0760,"The blisters are most often first seen on the face, middle of the body, or scalp, after a day or two, the blisters become cloudy and then scab, meanwhile, new blisters form in groups, they often appear in the mouth, in the vagina, and on the eyelids",the blisters are most often first seen on the face middle of the body or scalp after a day or two the blisters become cloudy and then scab meanwhile new blisters form in groups they often appear in the mouth in the vagina and on the eyelids,Eye,original data,1
+563,S1333,Thick yellow or green nasal discharge,thick yellow or green nasal discharge,"Ear, nose and throat","supplement (written by Claude, draft)",1
+564,S0480,"Thickened or leather-like areas, which can occur after long-term irritation and scratching",thickened or leatherlike areas which can occur after longterm irritation and scratching,Other or unsorted,original data,1
+565,S0725,"Tight, glossy, stretched appearance of the skin",tight glossy stretched appearance of the skin,"Skin, hair and nails",original data,1
+566,S1187,Tingling near the lips or mouth area,tingling near the lips or mouth area,Mouth and teeth,original data,1
+567,S1347,Tiny burrows or blisters between the fingers and on the wrists,tiny burrows or blisters between the fingers and on the wrists,"Skin, hair and nails","supplement (written by Claude, draft)",1
+568,S1316,Tiny white spots inside the mouth (Koplik spots),tiny white spots inside the mouth koplik spots,Mouth and teeth,original data,1
+569,S0337,"Tongue thrusting, drooling",tongue thrusting drooling,Mouth and teeth,original data,1
+570,S1017,"Tooth abnormalities, such as peg teeth, widely-spaced teeth",tooth abnormalities such as peg teeth widelyspaced teeth,Mouth and teeth,original data,1
+571,S0790,Trouble catching one's breath,trouble catching ones breath,Lungs and breathing,original data,1
+572,S0135,Unusual and excessive sweating on face or palms,unusual and excessive sweating on face or palms,Mental health and behaviour,original data,1
+573,S0752,"Unusual vaginal discharge that does not go away: discharge may be gray, white or yellow in color",unusual vaginal discharge that does not go away discharge may be gray white or yellow in color,Women's health and pregnancy,original data,1
+574,S0619,Urinary incontinence,urinary incontinence,Urinary and kidney,original data,1
+575,S0511,Uses gestures instead of words,uses gestures instead of words,Other or unsorted,original data,1
+576,S0350,Using pills to make themselves urinate,using pills to make themselves urinate,Urinary and kidney,original data,1
+577,S0756,Vaginal itching,vaginal itching,Women's health and pregnancy,original data,1
+578,S1227,Vertigo (sensation that surroundings are spinning) with nausea and vomiting,vertigo sensation that surroundings are spinning with nausea and vomiting,Digestive system,original data,1
+579,S0633,"Very irritable mood, racing thoughts, talking a lot, and false beliefs about self or abilities",very irritable mood racing thoughts talking a lot and false beliefs about self or abilities,Mental health and behaviour,original data,1
+580,S0249,"Vision problems, or functional, blindness",vision problems or functional blindness,Eye,original data,1
+581,S0614,"Vision problems, such as a feeling that things are jumping or moving",vision problems such as a feeling that things are jumping or moving,Eye,original data,1
+582,S1258,Waking up several times during sleep,waking up several times during sleep,Urinary and kidney,original data,1
+583,S1037,Warm skin in the affected area,warm skin in the affected area,"Skin, hair and nails",original data,1
+584,S0701,Wasting away of the muscle under the thumb (in advanced or long-term cases),wasting away of the muscle under the thumb in advanced or longterm cases,"Bones, joints and muscles",original data,1
+585,S0888,"Watery diarrhea, which may be blood",watery diarrhea which may be blood,Digestive system,original data,1
+586,S0702,Weak grip,weak grip,General body,original data,1
+587,S1032,Weak urine stream,weak urine stream,Urinary and kidney,original data,1
+588,S0703,Weakness in one or both hands,weakness in one or both hands,"Bones, joints and muscles",original data,1
+589,S0445,Weakness of an arm or leg,weakness of an arm or leg,"Bones, joints and muscles",original data,1
+590,S1209,"Wheals may get bigger, spread, and join together to form larger areas of flat, raised skin",wheals may get bigger spread and join together to form larger areas of flat raised skin,"Skin, hair and nails",original data,1
+591,S1210,"Wheals often change shape, disappear, and reappear within minutes or hours, it is unusual for a wheal to last more than 48 hours",wheals often change shape disappear and reappear within minutes or hours it is unusual for a wheal to last more than 48 hours,Other or unsorted,original data,1
+592,S0687,"White or yellow center sores on the inner surface of the cheeks and lips, tongue, upper surface of the mouth, and the base of the gums",white or yellow center sores on the inner surface of the cheeks and lips tongue upper surface of the mouth and the base of the gums,Mouth and teeth,original data,1
+593,S0747,White or yellow mucus (leukorrhea),white or yellow mucus leukorrhea,Lungs and breathing,original data,1
+594,S0258,Widened blood vessels in the clear tissue covering the white of the eye,widened blood vessels in the clear tissue covering the white of the eye,Eye,original data,1
+595,S1259,Yellow color inside the mouth,yellow color inside the mouth,Mouth and teeth,original data,1
+596,S0776,Yellow skin or eyes,yellow skin or eyes,Eye,original data,1
+597,S0343,intense fear of gaining weight or becoming fat,intense fear of gaining weight or becoming fat,Mental health and behaviour,original data,1
+598,S1154,joint appears warm and red,joint appears warm and red,"Bones, joints and muscles",original data,1
+599,S0955,neck pain,neck pain,"Bones, joints and muscles",original data,1
+600,S1178,"numbness along your shoulder, elbow, forearm, and fingers",numbness along your shoulder elbow forearm and fingers,"Bones, joints and muscles",original data,1
+601,S0496,often forgetful,often forgetful,Head and nervous system,original data,1
+602,S1179,pain get worse after standing or sitting,pain get worse after standing or sitting,General body,original data,1
+603,S1180,pain get worse at night,pain get worse at night,General body,original data,1
+604,S1183,"pain get worse when straining or holding your breath, such as when having a bowel movement",pain get worse when straining or holding your breath such as when having a bowel movement,Digestive system,original data,1
+605,S1182,pain gets worse when bending backward or walking more than a few yards or meters,pain gets worse when bending backward or walking more than a few yards or meters,"Bones, joints and muscles",original data,1
+606,S1176,pain or numbness on the back of the calf or sole of the foot,pain or numbness on the back of the calf or sole of the foot,"Bones, joints and muscles",original data,1
+607,S1177,"pain when moving your neck, deep pain near or over the shoulder blade, or pain that moves to the upper arm, forearm, and fingers",pain when moving your neck deep pain near or over the shoulder blade or pain that moves to the upper arm forearm and fingers,"Bones, joints and muscles",original data,1
+608,S1175,"sharp pain in one part of the leg, hip, or buttocks, and numbness in other parts",sharp pain in one part of the leg hip or buttocks and numbness in other parts,"Bones, joints and muscles",original data,1
+609,S0404,"sharp, stabbing, tearing, or ripping chest pain",sharp stabbing tearing or ripping chest pain,Eye,original data,1
+610,S1051,staring spells,staring spells,Other or unsorted,original data,1
+611,S0310,swelling of tongue,swelling of tongue,Mouth and teeth,original data,1
+612,S1174,unable to pass stools,unable to pass stools,Digestive system,original data,1
+613,S1050,violent shaking and loss of alertness,violent shaking and loss of alertness,Other or unsorted,original data,1
+614,S0368,viral infection,viral infection,Other or unsorted,original data,1
