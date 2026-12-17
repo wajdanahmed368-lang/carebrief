@@ -20,22 +20,16 @@
   const conceptLabel = id => label(engine.conceptById[id]);
 
   function applyStaticText() {
-    document.documentElement.lang = state.lang === "ur" ? "ur" : "en";
+    document.documentElement.lang = "en";
     document.querySelectorAll("[data-t]").forEach(el => { const v = t(el.dataset.t); if (v) el.textContent = v; });
-    const dir = state.lang === "ur" ? "rtl" : "ltr";
-    $(".ask").dir = dir;
-    $(".hero-copy").dir = dir;
+    $(".ask").dir = "ltr";
+    $(".hero-copy").dir = "ltr";
     $("#symptoms").placeholder = t("placeholder");
   }
   function openWorkspace(focusInput) {
     const card = $("#analyzer");
     if (card.hidden) card.hidden = false;
     if (focusInput) $("#symptoms").focus();
-  }
-  function resolveLang(text) {
-    const pick = $("#lang").value;
-    const detected = pick === "auto" ? engine.detectLanguage(text) : pick;
-    return detected === "ur" ? "en" : detected;
   }
 
   // ---------- main actions ----------
@@ -44,7 +38,7 @@
     const text = $("#symptoms").value.trim();
     if (!text) { $("#symptoms").focus(); return; }
     state.text = text;
-    state.lang = resolveLang(text);
+    state.lang = "en";
     state.form = {};
     state.exclude = [];
     state.result = engine.analyze(text, {}, {});
@@ -353,11 +347,6 @@
   $("#symptoms").addEventListener("keydown", e => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) startAnalysis(); });
   $("#clearBtn").addEventListener("click", () => { $("#symptoms").value = ""; state.result = null; state.stage = "idle"; render(); $("#symptoms").focus(); });
   document.querySelectorAll(".ex").forEach(b => b.addEventListener("click", () => { $("#symptoms").value = b.textContent; startAnalysis(); }));
-  $("#lang").addEventListener("change", () => {
-    state.lang = resolveLang($("#symptoms").value || "");
-    applyStaticText();
-    render();
-  });
 
   renderHeroArt();
   applyStaticText();
